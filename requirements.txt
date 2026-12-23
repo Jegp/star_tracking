@@ -1,0 +1,11 @@
+# Python 3.10+; install a CUDA-enabled PyTorch wheel first for GPU use.
+# Faery also requires Git, Rust, nasm, and Clang development headers to build.
+numpy>=1.26
+torch>=2.2
+h5py>=3.10
+Pillow>=10.0
+pytest>=8.0
+
+# Required upstream branches, not the default main branches.
+norse @ git+https://github.com/norse/norse.git@rf
+faery @ git+https://github.com/aestream/faery.git@skills

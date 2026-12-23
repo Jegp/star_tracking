@@ -1,0 +1,15 @@
+# Local dependency checkouts, tools, and input material
+/faery/
+/.tools/
+/.vibe/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Editor and operating-system files
+.DS_Store
+*.swp

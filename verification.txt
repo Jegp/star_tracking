@@ -1,0 +1,18 @@
+temporal_scales: (0.5, 1.0, 2.0, 4.0, 8.0)
+orientations_per_scale: 12
+proposal_threshold: 0.35
+frames: 150
+proposals: 1941
+valid_track_links: 1145
+residual_valid_links: 1137
+active_persistent_tracks: 10
+dominant_flow_px_per_s: [-0.013427734374964327, 1.1938269478933818]
+
+control_proposals: 625
+control_coordinate_recall: 0.6160
+new_coordinate_fraction: 0.8016
+control_valid_track_links: 455
+new_valid_track_links: 1145
+control_active_persistent_tracks: 3
+new_active_persistent_tracks: 10
+note: coordinate overlap and track persistence are diagnostics, not accuracy metrics
